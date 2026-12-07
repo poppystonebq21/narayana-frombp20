@@ -6,6 +6,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { SectionHeader } from "@/components/section-header"
+import { VideoTestimonialsSection, TherapyInActionSection } from "@/components/video-sections"
 import { useI18n } from "@/lib/i18n"
 import { openWhatsApp, buildServiceEnquiryMessage } from "@/lib/whatsapp"
 
@@ -511,6 +512,10 @@ export function HomePage() {
           </div>
         </div>
       </section>
+
+      <TherapyInActionSection showViewAll />
+
+      <VideoTestimonialsSection showViewAll />
 
       {/* Testimonials */}
       <section className="py-12 md:py-16">

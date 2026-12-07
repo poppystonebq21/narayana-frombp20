@@ -5,6 +5,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Separator } from "@/components/ui/separator"
 import { SectionHeader } from "@/components/section-header"
+import { TherapyInActionSection } from "@/components/video-sections"
 import { useI18n } from "@/lib/i18n"
 import { openWhatsApp, buildServiceEnquiryMessage } from "@/lib/whatsapp"
 
@@ -150,6 +151,8 @@ export function ServicesPage() {
           })}
         </div>
       </section>
+
+      <TherapyInActionSection />
 
       {/* Specializations */}
       <section className="bg-card py-12 md:py-16">

@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { SectionHeader } from "@/components/section-header"
+import { VideoTestimonialsSection } from "@/components/video-sections"
 import { useI18n } from "@/lib/i18n"
 import { openWhatsApp } from "@/lib/whatsapp"
 
@@ -101,6 +102,8 @@ export function TestimonialsPage() {
           </Card>
         </div>
       </section>
+
+      <VideoTestimonialsSection className="my-4" />
 
       {/* Reviews Grid */}
       <section className="py-8 md:py-12">
